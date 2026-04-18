@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+wheels/
+*.whl
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env.bak
+
+# uv
+.uv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.secret
+secrets/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+junit*.xml
+
+# Type checking & linting
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+logs/
+tmp/
+
+# Vector DB / RAG artifacts
+chroma_db/
+faiss_index/
+*.index
+*.pkl
+embeddings/
+vector_store/
+
+# LLM / model files
+*.bin
+*.pt
+*.gguf
+models/weights/
+
+# Uploads & user data
+uploads/
+data/raw/
+data/processed/
+
+# Distribution / packaging
+.Python
+htmlcov/
+
+# requirements.txt
+requirements.txt
+requirements-dev.txt
