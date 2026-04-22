@@ -7,4 +7,5 @@ class User(Base):
 
     user_id = Column(String, primary_key=True, index=True)
     hashed_password = Column(String, nullable=False)
+    role = Column(String, nullable=False, default="viewer")
     created_at = Column(DateTime(timezone=True), server_default=func.now())
