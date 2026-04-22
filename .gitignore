@@ -94,3 +94,6 @@ requirements-dev.txt
 
 #claude
 CLAUDE.local.md
+
+# SQLite databases
+*.db
